@@ -1,7 +1,7 @@
 class Hum < Formula
   desc "Terminal media player for local music, YouTube Music, and podcasts"
   homepage "https://github.com/zblauser/hum"
-  version "0.1.8"
+  version "0.1.9"
   license "MIT"
 
   head do
@@ -14,18 +14,18 @@ class Hum < Formula
 
   # Prebuilt: no Intel-mac zig bottle exists, and zig from source means LLVM from source.
   on_macos do
-    url "https://github.com/zblauser/hum/releases/download/v0.1.8/hum-macos-universal.tar.gz"
-    sha256 "5eee6cf675b5aeb868d6333d24c825296dbb50c64b7d8953ec96326e507305c5"
+    url "https://github.com/zblauser/hum/releases/download/v0.1.9/hum-macos-universal.tar.gz"
+    sha256 "e2f4a561bdd4e39f4475b7a4f25d75edeeb55558ddc0b7dad6a6354155aee229"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/zblauser/hum/releases/download/v0.1.8/hum-linux-x86_64.tar.gz"
-      sha256 "413e9f8fb020d62c592fb7e102136f851c561084d76d09364ed29af686fa1f93"
+      url "https://github.com/zblauser/hum/releases/download/v0.1.9/hum-linux-x86_64.tar.gz"
+      sha256 "26c96cc8912c630b2db7e2c8f0b3075cc275b15ffc036ae6aa5003cdba0e8ffb"
     end
     on_arm do
-      url "https://github.com/zblauser/hum/releases/download/v0.1.8/hum-linux-arm64.tar.gz"
-      sha256 "6b3dc44385a6ce92633dc2bca35872d4355fd846121bf884a525e54bd2909b0e"
+      url "https://github.com/zblauser/hum/releases/download/v0.1.9/hum-linux-arm64.tar.gz"
+      sha256 "77c055be4224b10e972b4ed9cc4a4663268235711a5df099316336f0cb379094"
     end
   end
 
